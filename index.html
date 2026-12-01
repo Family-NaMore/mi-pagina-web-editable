@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi página web editable</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    
+<main class="contenedor">
+    <section class="tarjeta">
+        <div class="decoracion">✨</div>
+
+        <h1 id="tituloPagina">
+            Bienvenido a mi página web
+        </h1>
+
+        <p id="textoPagina">
+            Esta página tendrá contenido que podré modificar desde un panel privado.
+        </p>
+        
+<img
+    id="imagenPrincipal"
+    src=""
+    alt="Imagen principal"
+    style="display:none; width:100%; max-width:650px;
+    height:350px; object-fit:cover;
+    border-radius:20px; margin:25px auto;"
+>
+
+<section class="seccion-galeria">
+    <h2>📸 Nuestra galería</h2>
+
+    <p>Momentos especiales que queremos compartir contigo.</p>
+
+    <div id="galeriaPublica" class="galeria-publica">
+        Cargando fotografías...
+    </div>
+
+
+
+<div id="visorImagen" class="visor-imagen">
+
+    <button id="cerrarVisor" class="cerrar-visor" aria-label="Cerrar">
+        &times;
+    </button>
+
+    <button id="fotoAnterior" class="flecha-visor anterior" aria-label="Fotografía anterior">
+        &#10094;
+    </button>
+
+    <div class="contenido-visor">
+        <img id="imagenAmpliada" src="" alt="Fotografía ampliada">
+    </div>
+
+    <button id="fotoSiguiente" class="flecha-visor siguiente" aria-label="Fotografía siguiente">
+        &#10095;
+    </button>
+
+</div>
+
+</section>
+
+        <div class="mensaje-final">
+            ¡Gracias por visitarnos!
+        </div>
+    </section>
+</main>
+
+    Esta página tendrá
+</p>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
